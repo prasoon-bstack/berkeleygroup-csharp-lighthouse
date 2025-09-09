@@ -14,11 +14,11 @@ namespace csharp_selenium_browserstack
     {
         public static void execute()
         {
-            Thread device1 = new Thread(obj => sampleTestCase("Safari", "latest", null, "14", "iPhone 12 Pro Max", "true", "iPhone 12 Pro Max - safari latest", "Parallel-build-csharp"));
-            Thread device2 = new Thread(obj => sampleTestCase("Chrome", "latest", null, null, "Samsung Galaxy S20", "true", "Samsung Galaxy S20 - Chrome latest", "Parallel-build-csharp"));
-            Thread device3 = new Thread(obj => sampleTestCase("Firefox", "latest", "OSX", "Monterey", null, null, "macOS Monterey - Firefox latest", "Parallel-build-csharp"));
-            Thread device4 = new Thread(obj => sampleTestCase("Safari", "latest", "OSX", "Big Sur", null, null, "macOS Big Sur - Safari latest", "Parallel-build-csharp"));
-            Thread device5 = new Thread(obj => sampleTestCase("Edge", "latest", "Windows", "10", null, null, "Windows - Edge latest", "Parallel-build-csharp"));
+            Thread device1 = new Thread(obj => sampleTestCase("Safari", "latest", "", "14", "iPhone 12 Pro Max", "true", "iPhone 12 Pro Max - safari latest", "Parallel-build-csharp"));
+            Thread device2 = new Thread(obj => sampleTestCase("Chrome", "latest", "", "", "Samsung Galaxy S20", "true", "Samsung Galaxy S20 - Chrome latest", "Parallel-build-csharp"));
+            Thread device3 = new Thread(obj => sampleTestCase("Firefox", "latest", "OSX", "Monterey", "", "", "macOS Monterey - Firefox latest", "Parallel-build-csharp"));
+            Thread device4 = new Thread(obj => sampleTestCase("Safari", "latest", "OSX", "Big Sur", "", "", "macOS Big Sur - Safari latest", "Parallel-build-csharp"));
+            Thread device5 = new Thread(obj => sampleTestCase("Edge", "latest", "Windows", "10", "", "", "Windows - Edge latest", "Parallel-build-csharp"));
 
             //Executing the methods
             device1.Start();

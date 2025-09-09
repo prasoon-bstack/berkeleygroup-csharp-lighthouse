@@ -7,21 +7,24 @@ namespace csharp_selenium_browserstack
         {
             foreach (Object obj in args)
             {
-                String test = obj.ToString();
-                switch (test)
+                String? test = obj?.ToString();
+                if (test != null)
                 {
-                    case "single":
-                        SingleTest.execute();
-                        break;
-                    case "local":
-                        LocalTest.execute();
-                        break;
-                    case "parallel":
-                        ParallelTests.execute();
-                        break;
-                    default:
-                        SingleTest.execute();
-                        break;
+                    switch (test)
+                    {
+                        case "single":
+                            SingleTest.execute();
+                            break;
+                        case "local":
+                            LocalTest.execute();
+                            break;
+                        case "parallel":
+                            ParallelTests.execute();
+                            break;
+                        default:
+                            SingleTest.execute();
+                            break;
+                    }
                 }
             }
         }
